@@ -9,6 +9,9 @@ python -m pip install -e .
 pytest -q
 ```
 
-Cycles require policy classification; a feedback loop is not automatically unsafe. See `M1296_SPEC.md`.
+Cycles require policy classification; a feedback loop is not automatically unsafe. See `M1296_SPEC.md` for the standard and `docs/database-first-governance.md` for change governance.
+
+## Documentation quality gate
+Pull requests run `docs-consistency` to verify the M1296 standard, database governance guidance, and local Markdown links. Implementation, schema, and migration changes require a documentation update in the same PR. This check does not execute graph workflows or classify cycles as safe by itself.
 
 Change trace: CHG-20261124-M36-001 (canonical record in 36OS-database).
